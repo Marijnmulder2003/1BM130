@@ -1,0 +1,20 @@
+wijkcode,wijknaam,n_model_trips,observed_active_share,predicted_active_share,avg_trip_distance_hm,median_trip_distance_hm,prediction_gap,avg_trip_distance_km,median_trip_distance_km,within_bikeshed_share,model_signal
+WK077254,Dommelbeemd,198,0.247,0.306,154.07575757575756,50.0,0.058,15.408,5.0,0.404,Observed usage below model expectation
+WK077233,Oud-Tongelre,101,0.257,0.314,95.76237623762377,50.0,0.056,9.576,5.0,0.396,Observed usage below model expectation
+WK077253,Aanschot,352,0.315,0.369,110.95454545454545,36.0,0.054,11.095,3.6,0.489,Observed usage below model expectation
+WK077232,Doornakkers,93,0.301,0.348,201.98924731182797,49.0,0.047,20.199,4.9,0.43,Observed usage close to model expectation
+WK077223,Putten,235,0.404,0.445,96.60851063829787,30.0,0.041,9.661,3.0,0.54,Observed usage close to model expectation
+WK077272,Oud-Gestel,227,0.383,0.422,108.81497797356828,30.0,0.039,10.881,3.0,0.537,Observed usage close to model expectation
+WK077251,Ontginning,221,0.321,0.359,137.7737556561086,35.0,0.038,13.777,3.5,0.462,Observed usage close to model expectation
+WK077262,Halve Maan,199,0.362,0.399,154.14070351758795,34.0,0.037,15.414,3.4,0.477,Observed usage close to model expectation
+WK077243,Begijnenbroek,249,0.361,0.398,100.43775100401606,30.0,0.037,10.044,3.0,0.522,Observed usage close to model expectation
+WK077263,Meerhoven,227,0.264,0.299,74.4669603524229,45.0,0.035,7.447,4.5,0.405,Observed usage close to model expectation
+WK077252,Achtse Molen,304,0.336,0.364,87.4407894736842,40.0,0.029,8.744,4.0,0.434,Observed usage close to model expectation
+WK077242,Erp,180,0.444,0.457,131.12777777777777,30.0,0.012,13.113,3.0,0.556,Observed usage close to model expectation
+WK077241,Oud-Woensel,217,0.562,0.561,156.28571428571428,20.0,-0.001,15.629,2.0,0.599,Observed usage close to model expectation
+WK077221,Oud-Stratum,250,0.496,0.495,110.192,24.0,-0.001,11.019,2.4,0.572,Observed usage close to model expectation
+WK077273,Gestelse Ontginning,82,0.354,0.35,76.28048780487805,40.0,-0.004,7.628,4.0,0.39,Observed usage close to model expectation
+WK077261,Oud-Strijp,310,0.442,0.437,141.7774193548387,30.0,-0.005,14.178,3.0,0.526,Observed usage close to model expectation
+WK077211,Centrum,243,0.543,0.537,87.66666666666667,25.0,-0.006,8.767,2.5,0.58,Observed usage close to model expectation
+WK077222,Kortonjo,166,0.494,0.481,77.6144578313253,30.0,-0.013,7.761,3.0,0.542,Observed usage close to model expectation
+WK077231,De Laak,104,0.548,0.528,116.91346153846153,25.0,-0.021,11.691,2.5,0.567,Observed usage close to model expectation

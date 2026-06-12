@@ -1,0 +1,57 @@
+neighbourhood_proxy,income_group,n_trips,actual_local_active_share,predicted_local_active_share,prediction_gap,avg_distance_km,median_distance_km,within_bikeshed_share,policy_diagnosis
+5653,Low,15,0.267,0.477,0.211,4.993,3.0,0.6,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5642,Low,25,0.16,0.327,0.167,13.988,4.9,0.44,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5629,Low,11,0.273,0.417,0.144,7.364,3.0,0.545,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5652,Low,21,0.19,0.33,0.14,44.081,4.0,0.429,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5632,Middle-low,43,0.279,0.417,0.138,10.323,2.6,0.558,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5628,Middle-low,28,0.286,0.408,0.123,8.668,3.0,0.536,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5641,Middle-low,35,0.143,0.259,0.116,8.391,4.0,0.371,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5645,Middle-low,15,0.267,0.381,0.114,8.94,3.3,0.467,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5654,Middle-low,33,0.455,0.541,0.087,6.191,2.0,0.727,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5652,Middle-low,34,0.382,0.46,0.078,5.938,3.0,0.529,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5654,Low,43,0.279,0.348,0.069,8.321,3.6,0.442,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5658,Middle-low,49,0.265,0.327,0.062,7.571,4.8,0.449,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5627,Middle-low,67,0.403,0.461,0.058,6.115,2.5,0.537,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5646,Middle-low,18,0.333,0.386,0.053,8.022,5.25,0.444,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5621,Middle-low,14,0.429,0.48,0.052,26.25,2.3,0.571,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5631,Low,31,0.452,0.503,0.051,4.477,2.0,0.645,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5625,Middle-low,36,0.361,0.412,0.051,7.2,2.9,0.556,"High predicted potential, low observed active transport — investigate barriers such as safety, comfort, bike parking, affordability, or route quality"
+5614,Middle-low,24,0.333,0.382,0.049,20.975,3.5,0.458,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5628,Low,61,0.361,0.398,0.037,7.449,2.8,0.607,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5632,Low,37,0.162,0.195,0.033,13.832,5.0,0.297,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5629,Middle-low,45,0.244,0.277,0.033,12.862,6.0,0.333,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5655,Middle-low,19,0.263,0.293,0.03,11.763,4.2,0.316,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5641,Low,30,0.3,0.33,0.03,12.557,5.0,0.4,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5644,Low,25,0.36,0.39,0.03,7.284,3.3,0.44,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5623,Middle-low,33,0.333,0.359,0.025,10.33,5.0,0.455,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5624,Middle-low,25,0.2,0.222,0.022,34.504,5.0,0.24,Moderate underperformance — monitor and combine with local infrastructure/accessibility evidence
+5622,Middle-low,38,0.579,0.598,0.019,2.879,1.7,0.711,Observed active transport roughly matches model expectation — no clear underperformance signal
+5643,Middle-low,27,0.407,0.425,0.018,7.311,2.9,0.519,Observed active transport roughly matches model expectation — no clear underperformance signal
+5614,Low,16,0.375,0.392,0.017,18.206,4.55,0.438,Observed active transport roughly matches model expectation — no clear underperformance signal
+5612,Low,100,0.47,0.487,0.017,17.794,3.0,0.52,Observed active transport roughly matches model expectation — no clear underperformance signal
+5631,Middle-low,20,0.3,0.312,0.012,14.16,4.85,0.45,Observed active transport roughly matches model expectation — no clear underperformance signal
+5627,Low,14,0.214,0.222,0.007,9.643,7.7,0.286,Observed active transport roughly matches model expectation — no clear underperformance signal
+5612,Middle-low,47,0.617,0.622,0.004,3.434,2.0,0.681,Observed active transport roughly matches model expectation — no clear underperformance signal
+5617,Low,36,0.25,0.254,0.004,36.117,7.2,0.306,Observed active transport roughly matches model expectation — no clear underperformance signal
+5622,Low,28,0.286,0.288,0.002,21.25,5.65,0.357,Observed active transport roughly matches model expectation — no clear underperformance signal
+5658,Low,10,0.3,0.302,0.002,4.42,4.5,0.4,Observed active transport roughly matches model expectation — no clear underperformance signal
+5625,Low,51,0.412,0.413,0.001,3.943,2.5,0.529,Observed active transport roughly matches model expectation — no clear underperformance signal
+5615,Middle-low,56,0.536,0.536,0.0,5.418,2.4,0.607,Observed active transport roughly matches model expectation — no clear underperformance signal
+5611,Middle-low,57,0.439,0.438,-0.001,5.179,3.5,0.456,Observed active transport roughly matches model expectation — no clear underperformance signal
+5651,Middle-low,22,0.136,0.128,-0.008,33.645,10.1,0.136,Observed active transport roughly matches model expectation — no clear underperformance signal
+5655,Low,16,0.562,0.546,-0.016,2.781,2.75,0.625,Observed active transport roughly matches model expectation — no clear underperformance signal
+5623,Low,49,0.449,0.432,-0.017,11.984,3.0,0.531,Observed active transport roughly matches model expectation — no clear underperformance signal
+5624,Low,35,0.429,0.407,-0.022,26.531,4.0,0.457,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5615,Low,18,0.611,0.589,-0.022,2.494,2.95,0.722,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5643,Low,54,0.556,0.533,-0.023,10.68,2.0,0.63,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5653,Middle-low,24,0.333,0.309,-0.024,5.112,3.35,0.417,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5644,Middle-low,35,0.571,0.541,-0.031,6.503,2.3,0.6,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5616,Low,44,0.545,0.514,-0.031,7.245,2.65,0.614,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5613,Middle-low,17,0.471,0.438,-0.032,10.459,3.5,0.471,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5642,Middle-low,26,0.346,0.309,-0.037,15.742,4.5,0.385,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5616,Middle-low,54,0.463,0.425,-0.038,12.88,3.5,0.5,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5613,Low,27,0.667,0.626,-0.041,23.063,1.9,0.667,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5611,Low,76,0.671,0.63,-0.041,13.379,2.5,0.671,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5617,Middle-low,23,0.348,0.301,-0.047,37.378,13.0,0.348,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5626,Middle-low,17,0.471,0.417,-0.053,6.676,4.2,0.471,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions
+5621,Low,16,0.688,0.582,-0.105,4.619,1.35,0.688,Observed active transport higher than expected — protect and strengthen existing walking/cycling conditions

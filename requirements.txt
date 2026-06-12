@@ -1,0 +1,16 @@
+streamlit
+pandas
+plotly
+numpy
+openai
+python-dotenv
+joblib
+scikit-learn
+geopandas
+osmnx
+matplotlib
+scipy
+statsmodels
+openpyxl
+lxml
+pyproj
